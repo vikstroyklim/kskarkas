@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f2eb;
+  --panel: rgba(255, 255, 255, 0.68);
+  --ink: #0e0f12;
+  --muted: rgba(14, 15, 18, 0.62);
+  --border: rgba(14, 15, 18, 0.14);
+  --shadow: 0 22px 60px rgba(14, 15, 18, 0.18);
+  --accent: #ff4d1a;
+  --wood: #b8773a;
+
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.55;
+  font-weight: 420;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  --bg: #0b0c0f;
+  --panel: rgba(18, 19, 24, 0.64);
+  --ink: #f6f2eb;
+  --muted: rgba(246, 242, 235, 0.62);
+  --border: rgba(246, 242, 235, 0.16);
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.5);
+  --accent: #ff6a3d;
+  --wood: #d8a06b;
+}
+
+body {
+  background: radial-gradient(1200px 900px at 18% 10%, rgba(184, 119, 58, 0.22), transparent 55%),
+    radial-gradient(1000px 800px at 84% 0%, rgba(255, 77, 26, 0.12), transparent 55%),
+    radial-gradient(1200px 900px at 50% 110%, rgba(14, 15, 18, 0.12), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+}
+
+::selection {
+  background: rgba(255, 77, 26, 0.22);
+}
+
+.font-display {
+  font-family: "Literata", ui-serif, Georgia, serif;
+  font-variation-settings: "opsz" 36;
+}
+
+.grain {
+  background-image: radial-gradient(rgba(14, 15, 18, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+  opacity: 0.45;
+  pointer-events: none;
+}
